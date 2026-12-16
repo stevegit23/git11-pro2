@@ -10,5 +10,6 @@ public class Main {
 
     public static void int add(int a, int b){
         return a+b;
-    }
+    } 
+    
 }
